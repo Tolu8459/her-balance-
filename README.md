@@ -14,8 +14,8 @@ Team Members
 
 - Arogundade Toluwani — Product / Strategy
 - Eyaadah Daniella Shalom — Development
-- [Name] — Design
-- [Name] — Research / Operations
+- Abdul-rahman Shukroh Olamide — Design
+- My name is Ezeonye Lotachukwu — Research / Operations
 
 ---
 
@@ -266,8 +266,8 @@ Team Contributions
 Name| Role| Contribution
 Arogundade Toluwani Christabel| Product| Strategy
 Eyaadah Daniela Shalom| Development| Build
-[Name]| Design| UI/UX
-[Name]| Research| Validation
+Abdul-rahman Shukroh Olamide | Design| UI/UX
+Ezeonye Lotachukwu Research| Validation
 
 ---
 
